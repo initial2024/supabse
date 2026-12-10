@@ -6,6 +6,8 @@ Updated: 2026-12-10. A central directory for project continuity across ChatGPT a
 
 Coverage: **54 repositories** visible through the two connected GitHub accounts (39 public, 15 private). Only verified recent engineering statuses are identified as such. Unverified does not mean abandoned, incomplete, or paused. Repository count is not a count of independent products.
 
+Project continuity: [REPI / Orbit engineering handoff](https://github.com/u2584604327-a11y/repi/blob/main/docs/ENGINEERING_HANDOFF.md) (owner-authorized access only). Current engineering details remain in the original repository.
+
 ## 1. Major recent projects
 
 
