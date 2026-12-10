@@ -1,113 +1,116 @@
-# Project Index / 项目总索引
+# Project Index
 
-更新：2026-12-10。统一跨 GPT 账号、跨 AI 的项目入口；不是源码镜像、部署控制台或私人资料库。
+**English** · [简体中文](README.zh-CN.md)
 
-覆盖本次 GitHub 连接可见的两个账号共 **54 个仓库**（公开 39，私有 15）。已核实的近期工程状态单列，其余只登记仓库位置；“待核实”不等于未完成、废弃或暂停。仓库数不等于独立产品数，实验分支、镜像和测试仓库也纳入索引。
+Updated: 2026-12-10. A central directory for project continuity across ChatGPT accounts and other AI assistants. This repository is not a source mirror, deployment console, or private-data archive.
 
-## 1. 近期主要项目
+Coverage: **54 repositories** visible through the two connected GitHub accounts (39 public, 15 private). Only verified recent engineering statuses are identified as such. Unverified does not mean abandoned, incomplete, or paused. Repository count is not a count of independent products.
 
-| 项目 | 简要状态 | 原仓库 |
+## 1. Major recent projects
+
+
+| Project | Status | Source |
 | --- | --- | --- |
-| orbit-admin-android | 已有正式版；下一版候选 CI 已通过，尚未正式发布 | [initial2024/orbit-admin-android](https://github.com/initial2024/orbit-admin-android) |
-| kango99w-temp-mail | 持续维护 | [initial2024/kango99w-temp-mail](https://github.com/initial2024/kango99w-temp-mail) |
-| repi | 开发与部署验收中 | [u2584604327-a11y/repi](https://github.com/u2584604327-a11y/repi) |
-| avenqir-site | 已上线，持续维护 | [initial2024/avenqir-site](https://github.com/initial2024/avenqir-site) |
-| mobileoe | 开发与验收中 | [initial2024/mobileoe](https://github.com/initial2024/mobileoe) |
-| dshe | 候选版验收中 | [u2584604327-a11y/dshe](https://github.com/u2584604327-a11y/dshe) |
-| game | 开发中 | [initial2024/game](https://github.com/initial2024/game) |
-| domain-automation | 持续维护 | [initial2024/domain-automation](https://github.com/initial2024/domain-automation) |
-| supabse | 索引已建立 | [initial2024/supabse](https://github.com/initial2024/supabse) |
+| orbit-admin-android | Stable release exists; next candidate passed CI, not released | [initial2024/orbit-admin-android](https://github.com/initial2024/orbit-admin-android) |
+| kango99w-temp-mail | Maintained | [initial2024/kango99w-temp-mail](https://github.com/initial2024/kango99w-temp-mail) |
+| repi | Development and deployment validation | [u2584604327-a11y/repi](https://github.com/u2584604327-a11y/repi) |
+| avenqir-site | Live; maintained | [initial2024/avenqir-site](https://github.com/initial2024/avenqir-site) |
+| mobileoe | Development and validation | [initial2024/mobileoe](https://github.com/initial2024/mobileoe) |
+| dshe | Candidate validation | [u2584604327-a11y/dshe](https://github.com/u2584604327-a11y/dshe) |
+| game | In development | [initial2024/game](https://github.com/initial2024/game) |
+| domain-automation | Maintained | [initial2024/domain-automation](https://github.com/initial2024/domain-automation) |
+| supabse | Index established | [initial2024/supabse](https://github.com/initial2024/supabse) |
 
-## 2. 完整仓库清单
 
-以下按所有者及可见性分组，每个仓库只在本节出现一次。私有入口需所有者授权，索引不改变访问权限。
+## 2. Complete repository inventory
 
-### initial2024（43 个）
+Grouped by owner and visibility. Private links require owner-authorized access; this index does not grant permission.
+### initial2024 (43)
 
-**公开（34 个）**
+**Public (34)**
 
-| 仓库 | 状态 |
+| Repository | Status |
 | --- | --- |
-| [api-proxy-](https://github.com/initial2024/api-proxy-) | 待核实；以原仓库为准 |
-| [avenqir-site](https://github.com/initial2024/avenqir-site) | 已上线，持续维护 |
-| [ck](https://github.com/initial2024/ck) | 待核实；以原仓库为准 |
-| [Codex-AI-Router-V1](https://github.com/initial2024/Codex-AI-Router-V1) | 待核实；以原仓库为准 |
-| [codexab](https://github.com/initial2024/codexab) | 待核实；以原仓库为准 |
-| [codexab-deep](https://github.com/initial2024/codexab-deep) | 待核实；以原仓库为准 |
-| [cs](https://github.com/initial2024/cs) | 待核实；以原仓库为准 |
-| [dn](https://github.com/initial2024/dn) | 待核实；以原仓库为准 |
-| [domain-automation](https://github.com/initial2024/domain-automation) | 持续维护 |
-| [ds](https://github.com/initial2024/ds) | 待核实；以原仓库为准 |
-| [fish](https://github.com/initial2024/fish) | 待核实；以原仓库为准 |
-| [game](https://github.com/initial2024/game) | 开发中 |
-| [gs](https://github.com/initial2024/gs) | 待核实；以原仓库为准 |
-| [jc](https://github.com/initial2024/jc) | 待核实；以原仓库为准 |
-| [lingche-feedback](https://github.com/initial2024/lingche-feedback) | 待核实；以原仓库为准 |
-| [Local-Dream-Android-Enhanced-Edition](https://github.com/initial2024/Local-Dream-Android-Enhanced-Edition) | 待核实；以原仓库为准 |
-| [m](https://github.com/initial2024/m) | 待核实；以原仓库为准 |
-| [mobileoe](https://github.com/initial2024/mobileoe) | 开发与验收中 |
-| [orbit-admin-android](https://github.com/initial2024/orbit-admin-android) | 已有正式版；下一版候选 CI 已通过，尚未正式发布 |
-| [orbit-game-ci-sandbox](https://github.com/initial2024/orbit-game-ci-sandbox) | 待核实；以原仓库为准 |
-| [orbit-IME-Android](https://github.com/initial2024/orbit-IME-Android) | 待核实；以原仓库为准 |
-| [orbit-virtual-life](https://github.com/initial2024/orbit-virtual-life) | 待核实；以原仓库为准 |
-| [q](https://github.com/initial2024/q) | 待核实；以原仓库为准 |
-| [register](https://github.com/initial2024/register) | 待核实；以原仓库为准 |
-| [subdomain](https://github.com/initial2024/subdomain) | 待核实；以原仓库为准 |
-| [supabse](https://github.com/initial2024/supabse) | 索引已建立 |
-| [text](https://github.com/initial2024/text) | 待核实；以原仓库为准 |
-| [tinybrickboy-register](https://github.com/initial2024/tinybrickboy-register) | 待核实；以原仓库为准 |
-| [tra](https://github.com/initial2024/tra) | 待核实；以原仓库为准 |
-| [vp](https://github.com/initial2024/vp) | 待核实；以原仓库为准 |
-| [vp-](https://github.com/initial2024/vp-) | 待核实；以原仓库为准 |
-| [webs](https://github.com/initial2024/webs) | 待核实；以原仓库为准 |
-| [wet](https://github.com/initial2024/wet) | 待核实；以原仓库为准 |
-| [zako.work](https://github.com/initial2024/zako.work) | 待核实；以原仓库为准 |
+| [api-proxy-](https://github.com/initial2024/api-proxy-) | Unverified; see source repository |
+| [avenqir-site](https://github.com/initial2024/avenqir-site) | Live; maintained |
+| [ck](https://github.com/initial2024/ck) | Unverified; see source repository |
+| [Codex-AI-Router-V1](https://github.com/initial2024/Codex-AI-Router-V1) | Unverified; see source repository |
+| [codexab](https://github.com/initial2024/codexab) | Unverified; see source repository |
+| [codexab-deep](https://github.com/initial2024/codexab-deep) | Unverified; see source repository |
+| [cs](https://github.com/initial2024/cs) | Unverified; see source repository |
+| [dn](https://github.com/initial2024/dn) | Unverified; see source repository |
+| [domain-automation](https://github.com/initial2024/domain-automation) | Maintained |
+| [ds](https://github.com/initial2024/ds) | Unverified; see source repository |
+| [fish](https://github.com/initial2024/fish) | Unverified; see source repository |
+| [game](https://github.com/initial2024/game) | In development |
+| [gs](https://github.com/initial2024/gs) | Unverified; see source repository |
+| [jc](https://github.com/initial2024/jc) | Unverified; see source repository |
+| [lingche-feedback](https://github.com/initial2024/lingche-feedback) | Unverified; see source repository |
+| [Local-Dream-Android-Enhanced-Edition](https://github.com/initial2024/Local-Dream-Android-Enhanced-Edition) | Unverified; see source repository |
+| [m](https://github.com/initial2024/m) | Unverified; see source repository |
+| [mobileoe](https://github.com/initial2024/mobileoe) | Development and validation |
+| [orbit-admin-android](https://github.com/initial2024/orbit-admin-android) | Stable release exists; next candidate passed CI, not released |
+| [orbit-game-ci-sandbox](https://github.com/initial2024/orbit-game-ci-sandbox) | Unverified; see source repository |
+| [orbit-IME-Android](https://github.com/initial2024/orbit-IME-Android) | Unverified; see source repository |
+| [orbit-virtual-life](https://github.com/initial2024/orbit-virtual-life) | Unverified; see source repository |
+| [q](https://github.com/initial2024/q) | Unverified; see source repository |
+| [register](https://github.com/initial2024/register) | Unverified; see source repository |
+| [subdomain](https://github.com/initial2024/subdomain) | Unverified; see source repository |
+| [supabse](https://github.com/initial2024/supabse) | Index established |
+| [text](https://github.com/initial2024/text) | Unverified; see source repository |
+| [tinybrickboy-register](https://github.com/initial2024/tinybrickboy-register) | Unverified; see source repository |
+| [tra](https://github.com/initial2024/tra) | Unverified; see source repository |
+| [vp](https://github.com/initial2024/vp) | Unverified; see source repository |
+| [vp-](https://github.com/initial2024/vp-) | Unverified; see source repository |
+| [webs](https://github.com/initial2024/webs) | Unverified; see source repository |
+| [wet](https://github.com/initial2024/wet) | Unverified; see source repository |
+| [zako.work](https://github.com/initial2024/zako.work) | Unverified; see source repository |
 
-**私有（9 个）**
+**Private (9)**
 
-| 仓库 | 状态 |
+| Repository | Status |
 | --- | --- |
-| [kango-local-vault](https://github.com/initial2024/kango-local-vault) | 待核实；以原仓库为准 |
-| [kango-secure-archive](https://github.com/initial2024/kango-secure-archive) | 待核实；以原仓库为准 |
-| [kango99w-homepage](https://github.com/initial2024/kango99w-homepage) | 待核实；以原仓库为准 |
-| [kango99w-private-mailer](https://github.com/initial2024/kango99w-private-mailer) | 待核实；以原仓库为准 |
-| [kango99w-temp-mail](https://github.com/initial2024/kango99w-temp-mail) | 持续维护 |
-| [local-chatgpt-codex-bridge](https://github.com/initial2024/local-chatgpt-codex-bridge) | 待核实；以原仓库为准 |
-| [local-codex-chatgpt-bridge](https://github.com/initial2024/local-codex-chatgpt-bridge) | 待核实；以原仓库为准 |
-| [private-ai-chat-web](https://github.com/initial2024/private-ai-chat-web) | 待核实；以原仓库为准 |
-| [private-ai-chat-worker](https://github.com/initial2024/private-ai-chat-worker) | 待核实；以原仓库为准 |
+| [kango-local-vault](https://github.com/initial2024/kango-local-vault) | Unverified; see source repository |
+| [kango-secure-archive](https://github.com/initial2024/kango-secure-archive) | Unverified; see source repository |
+| [kango99w-homepage](https://github.com/initial2024/kango99w-homepage) | Unverified; see source repository |
+| [kango99w-private-mailer](https://github.com/initial2024/kango99w-private-mailer) | Unverified; see source repository |
+| [kango99w-temp-mail](https://github.com/initial2024/kango99w-temp-mail) | Maintained |
+| [local-chatgpt-codex-bridge](https://github.com/initial2024/local-chatgpt-codex-bridge) | Unverified; see source repository |
+| [local-codex-chatgpt-bridge](https://github.com/initial2024/local-codex-chatgpt-bridge) | Unverified; see source repository |
+| [private-ai-chat-web](https://github.com/initial2024/private-ai-chat-web) | Unverified; see source repository |
+| [private-ai-chat-worker](https://github.com/initial2024/private-ai-chat-worker) | Unverified; see source repository |
 
-### u2584604327-a11y（11 个）
+### u2584604327-a11y (11)
 
-**公开（5 个）**
+**Public (5)**
 
-| 仓库 | 状态 |
+| Repository | Status |
 | --- | --- |
-| [BaraPause-iso](https://github.com/u2584604327-a11y/BaraPause-iso) | 待核实；以原仓库为准 |
-| [dsh-new](https://github.com/u2584604327-a11y/dsh-new) | 待核实；以原仓库为准 |
-| [dshe](https://github.com/u2584604327-a11y/dshe) | 候选版验收中 |
-| [Jammer](https://github.com/u2584604327-a11y/Jammer) | 待核实；以原仓库为准 |
-| [sbara](https://github.com/u2584604327-a11y/sbara) | 待核实；以原仓库为准 |
+| [BaraPause-iso](https://github.com/u2584604327-a11y/BaraPause-iso) | Unverified; see source repository |
+| [dsh-new](https://github.com/u2584604327-a11y/dsh-new) | Unverified; see source repository |
+| [dshe](https://github.com/u2584604327-a11y/dshe) | Candidate validation |
+| [Jammer](https://github.com/u2584604327-a11y/Jammer) | Unverified; see source repository |
+| [sbara](https://github.com/u2584604327-a11y/sbara) | Unverified; see source repository |
 
-**私有（6 个）**
+**Private (6)**
 
-| 仓库 | 状态 |
+| Repository | Status |
 | --- | --- |
-| [internal-beyond](https://github.com/u2584604327-a11y/internal-beyond) | 待核实；以原仓库为准 |
-| [kango-local-vault-mobile](https://github.com/u2584604327-a11y/kango-local-vault-mobile) | 待核实；以原仓库为准 |
-| [orbit-city-sim](https://github.com/u2584604327-a11y/orbit-city-sim) | 待核实；以原仓库为准 |
-| [quizgate-android](https://github.com/u2584604327-a11y/quizgate-android) | 待核实；以原仓库为准 |
-| [rep](https://github.com/u2584604327-a11y/rep) | 待核实；以原仓库为准 |
-| [repi](https://github.com/u2584604327-a11y/repi) | 开发与部署验收中 |
+| [internal-beyond](https://github.com/u2584604327-a11y/internal-beyond) | Unverified; see source repository |
+| [kango-local-vault-mobile](https://github.com/u2584604327-a11y/kango-local-vault-mobile) | Unverified; see source repository |
+| [orbit-city-sim](https://github.com/u2584604327-a11y/orbit-city-sim) | Unverified; see source repository |
+| [quizgate-android](https://github.com/u2584604327-a11y/quizgate-android) | Unverified; see source repository |
+| [rep](https://github.com/u2584604327-a11y/rep) | Unverified; see source repository |
+| [repi](https://github.com/u2584604327-a11y/repi) | Development and deployment validation |
 
-## 3. AI 接手与更新规则
+## 3. AI handoff and maintenance
 
-- 先选择项目，阅读其 README、AGENTS.md（如存在）、工程交接文件、最新 PR、提交及真实验收记录。不要把历史 README 或本索引当作实时生产状态。
-- 已完成、未完成、暂停、失败、正式发布等详细状态只写在原仓库；必要时同步这里的粗粒度状态。
-- 新建仓库时追加索引；发现同名或类似项目不自动合并、删除或归档。
-- 私有仓库只列名称、链接、粗粒度状态，不公开个人资料、交易记录、主机地址、凭证、部署参数或安全漏洞。
-- 日常查询、受限计算和后台任务优先走经授权的专用 API；GitHub Actions 保留构建、测试及受保护发布。直连是否可用以各项目验收为准，不允许任意命令执行或权限绕过。
+- Select a project and read its README, AGENTS.md (if present), engineering handoff, latest PRs, commits and real validation evidence. Neither this index nor a historical README establishes current production status.
+- Keep detailed completed, pending, paused, failed and released milestones in the original repository. Update only the concise status here as necessary.
+- Add new repositories to both language versions. Do not assume similarly named repositories are identical or merge, delete or archive them.
+- For private projects, expose only names, links and coarse status. No personal data, trading records, host addresses, credentials, deployment parameters or security findings.
+- Prefer authorized service APIs for routine queries, bounded compute and background tasks; retain GitHub Actions for builds, tests and protected releases. Direct connectivity requires project-specific validation; never bypass permissions or expose arbitrary command execution.
 
-## 4. 换账号可复制指令
+## 4. Copyable handoff prompt
 
-请接手 https://github.com/initial2024/supabse 中指定的项目。先定位原仓库、读取工程交接及最新证据，再延续已有工作。保留功能、数据和安全门禁，不重复已经完成的任务，不虚报部署或验收。私有项目由所有者单独授权。
+Take over the specified project from https://github.com/initial2024/supabse. Locate its original repository, read its engineering handoff and current evidence, and continue existing work. Preserve functionality, data and security gates. Do not repeat finished tasks or invent deployment or test results. Private projects require separate owner authorization.
