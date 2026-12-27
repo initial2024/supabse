@@ -4,7 +4,7 @@
 
 更新：2026-12-27（新加坡日期）。统一跨 GPT 账号、跨 AI 的项目入口；不是源码镜像、部署控制台或私人资料库。
 
-覆盖本次 GitHub 连接可见的两个账号共 **54 个仓库**（公开 39，私有 15）。仓库清单已于本日重新核对；近期工程状态按可核验证据单列，历史上线记录不代表当前可用，其余只登记仓库位置；“待核实”不等于未完成、废弃或暂停。仓库数不等于独立产品数，实验分支、镜像和测试仓库也纳入索引。
+覆盖本次 GitHub 连接可见的两个账号共 **55 个仓库**（公开 40，私有 15）。仓库清单已于本日重新核对；近期工程状态按可核验证据单列，历史上线记录不代表当前可用，其余只登记仓库位置；“待核实”不等于未完成、废弃或暂停。仓库数不等于独立产品数，实验分支、镜像和测试仓库也纳入索引。
 
 项目续接：[REPI / Orbit 永久工程交接](https://github.com/u2584604327-a11y/repi/blob/main/docs/ENGINEERING_HANDOFF.md)（需所有者授权）。具体工程状态与验收记录保留在原仓库。
 
@@ -20,6 +20,7 @@
 | dshe | 候选版验收中；近期升级仍为草稿，正式发布未核实 | [u2584604327-a11y/dshe](https://github.com/u2584604327-a11y/dshe) |
 | game | 已有 v0.7.1 开发 APK 记录；尚未结项 | [initial2024/game](https://github.com/initial2024/game) |
 | domain-automation | 维护中；2026-12-26 最新可见就绪巡检通过 | [initial2024/domain-automation](https://github.com/initial2024/domain-automation) |
+| conversation-pulse（对话脉搏） | V1.7.8 脱敏候选源码已提交；102 项合成断言及 PNG 自检通过；宿主正式发布未核实 | [initial2024/conversation-pulse](https://github.com/initial2024/conversation-pulse) |
 | supabse | 中英文索引与接手指引已更新 | [initial2024/supabse](https://github.com/initial2024/supabse) |
 
 ### 状态依据（2026-12-27）
@@ -30,21 +31,17 @@
 - DSH：[原仓库](https://github.com/u2584604327-a11y/dshe) 仍有开放的升级草稿；不宣称已正式发布。
 - Chronicle AI：[原 README](https://github.com/initial2024/game) 记载开发 APK 及验收边界；域名自动化：[Actions 记录](https://github.com/initial2024/domain-automation/actions) 保留最新可见就绪巡检。
 
-### 其他项目交付物（不计入仓库数）
+### 对话脉搏续接
 
-| 项目 | 状态 |
-| --- | --- |
-| 对话脉搏（Conversation Pulse） | 私有插件；V1.7.8 本地候选通过 102 项合成回归断言及 PNG 自检。宿主安装、跨会话触发、真实附件投递待验；未确认独立 GitHub 仓库，不代表正式发布。 |
-
-私有交付物仍由所有者控制，本公开索引不记录插件标识、私聊正文、附件、个人资料或内部凭证。
+原独立便携交付物已迁入 [conversation-pulse](https://github.com/initial2024/conversation-pulse) 仓库：[已回读验证的源码提交](https://github.com/initial2024/conversation-pulse/commit/7355479414dbd8529db37bb5785bd327bcac9c79) · [永久维护指引](https://github.com/initial2024/conversation-pulse/blob/main/AGENTS.md) · [Muse 移植说明](https://github.com/initial2024/conversation-pulse/blob/main/MUSE.md)。所有者已确认公开脱敏源码；34 个源码及文档文件的 Git 哈希与本地候选一致。原私有插件属于独立宿主安装，不重复计入仓库数；未上传真实聊天、私有插件标识或凭证，未自动安装或发布插件。
 
 ## 2. 完整仓库清单
 
 以下按所有者及可见性分组，每个仓库只在本节出现一次。私有入口需所有者授权，索引不改变访问权限。
 
-### initial2024（43 个）
+### initial2024（44 个）
 
-**公开（34 个）**
+**公开（35 个）**
 
 | 仓库 | 状态 |
 | --- | --- |
@@ -54,6 +51,7 @@
 | [Codex-AI-Router-V1](https://github.com/initial2024/Codex-AI-Router-V1) | 待核实；以原仓库为准 |
 | [codexab](https://github.com/initial2024/codexab) | 待核实；以原仓库为准 |
 | [codexab-deep](https://github.com/initial2024/codexab-deep) | 待核实；以原仓库为准 |
+| [conversation-pulse](https://github.com/initial2024/conversation-pulse) | V1.7.8 脱敏候选源码已提交；102 项合成断言及 PNG 自检通过；宿主正式发布未核实 |
 | [cs](https://github.com/initial2024/cs) | 待核实；以原仓库为准 |
 | [dn](https://github.com/initial2024/dn) | 待核实；以原仓库为准 |
 | [domain-automation](https://github.com/initial2024/domain-automation) | 维护中；2026-12-26 最新可见就绪巡检通过 |

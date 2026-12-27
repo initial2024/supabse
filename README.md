@@ -4,7 +4,7 @@
 
 Updated: 2026-12-27 (Singapore date). A central directory for project continuity across ChatGPT accounts and other AI assistants. This repository is not a source mirror, deployment console, or private-data archive.
 
-Coverage: **54 repositories** visible through the two connected GitHub accounts (39 public, 15 private). Repository inventory rechecked on 2026-12-27. Recent engineering statuses are evidence-bounded; historical deployment is not proof of current uptime. Unverified does not mean abandoned, incomplete, or paused. Repository count is not a count of independent products.
+Coverage: **55 repositories** visible through the two connected GitHub accounts (40 public, 15 private). Repository inventory rechecked on 2026-12-27. Recent engineering statuses are evidence-bounded; historical deployment is not proof of current uptime. Unverified does not mean abandoned, incomplete, or paused. Repository count is not a count of independent products.
 
 Project continuity: [REPI / Orbit engineering handoff](https://github.com/u2584604327-a11y/repi/blob/main/docs/ENGINEERING_HANDOFF.md) (owner-authorized access only). Current engineering details remain in the original repository.
 
@@ -21,6 +21,7 @@ Project continuity: [REPI / Orbit engineering handoff](https://github.com/u25846
 | dshe | Candidate validation; latest upgrade drafts open, final release not verified | [u2584604327-a11y/dshe](https://github.com/u2584604327-a11y/dshe) |
 | game | Development APK v0.7.1 documented; project not finished | [initial2024/game](https://github.com/initial2024/game) |
 | domain-automation | Maintained; latest visible readiness checks succeeded on 2026-12-26 | [initial2024/domain-automation](https://github.com/initial2024/domain-automation) |
+| conversation-pulse | v1.7.8 sanitized source candidate committed; 102 synthetic assertions and PNG self-check passed; host release unverified | [initial2024/conversation-pulse](https://github.com/initial2024/conversation-pulse) |
 | supabse | Bilingual inventory and handoff refreshed | [initial2024/supabse](https://github.com/initial2024/supabse) |
 
 
@@ -32,20 +33,16 @@ Project continuity: [REPI / Orbit engineering handoff](https://github.com/u25846
 - DSH: [original repository](https://github.com/u2584604327-a11y/dshe) has open upgrade drafts. No new formal release is asserted.
 - Chronicle AI: [original README](https://github.com/initial2024/game) documents the development APK and its limits. Domain automation: [Actions history](https://github.com/initial2024/domain-automation/actions) records the latest visible readiness checks.
 
-### Other project deliverables (not counted as repositories)
+### Conversation Pulse continuation
 
-| Project | Status |
-| --- | --- |
-| Conversation Pulse / 对话脉搏 | Private plugin; v1.7.8 local candidate passed 102 synthetic regression assertions and PNG self-check. Host installation, cross-conversation triggering and actual attachment delivery remain unverified. No standalone GitHub repository confirmed; no release implied. |
-
-Private assets remain owner-controlled. This public index does not include plugin identifiers, private chat content, attachments, personal details or internal credentials.
+The previously unhosted portable project now has its own repository: [conversation-pulse](https://github.com/initial2024/conversation-pulse), [verified source commit](https://github.com/initial2024/conversation-pulse/commit/7355479414dbd8529db37bb5785bd327bcac9c79), [permanent maintenance instructions](https://github.com/initial2024/conversation-pulse/blob/main/AGENTS.md), and [Muse guide](https://github.com/initial2024/conversation-pulse/blob/main/MUSE.md). The repository was added with owner approval; the existing private plugin is a separate host installation and is not counted as another repository. The complete 34-file source tree has been hash-verified against the local candidate. No live chat, private plugin ID or credential is included. The plugin has not been automatically installed or released.
 
 ## 2. Complete repository inventory
 
 Grouped by owner and visibility. Private links require owner-authorized access; this index does not grant permission.
-### initial2024 (43)
+### initial2024 (44)
 
-**Public (34)**
+**Public (35)**
 
 | Repository | Status |
 | --- | --- |
@@ -55,6 +52,7 @@ Grouped by owner and visibility. Private links require owner-authorized access; 
 | [Codex-AI-Router-V1](https://github.com/initial2024/Codex-AI-Router-V1) | Unverified; see source repository |
 | [codexab](https://github.com/initial2024/codexab) | Unverified; see source repository |
 | [codexab-deep](https://github.com/initial2024/codexab-deep) | Unverified; see source repository |
+| [conversation-pulse](https://github.com/initial2024/conversation-pulse) | v1.7.8 sanitized source candidate committed; 102 synthetic assertions and PNG self-check passed; host release unverified |
 | [cs](https://github.com/initial2024/cs) | Unverified; see source repository |
 | [dn](https://github.com/initial2024/dn) | Unverified; see source repository |
 | [domain-automation](https://github.com/initial2024/domain-automation) | Maintained; latest visible readiness checks succeeded on 2026-12-26 |
